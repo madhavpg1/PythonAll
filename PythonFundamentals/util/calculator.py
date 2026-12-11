@@ -10,3 +10,5 @@ def add_num(a, b):
 def subtract_num(a, b):
     return a - b
 >>>>>>> feature/calculator-substract
+def multiply_num(a, b):
+    return a * b   
