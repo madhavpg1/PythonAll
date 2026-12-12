@@ -7,6 +7,12 @@ def divide_num(a, b):
     return a / b
 def subtract_num(a, b):
     return a - b
+<<<<<<< HEAD
 
 def power(a, b):
     return a ** b
+=======
+>>>>>>> feature/calculator-substract
+def multiply_num(a, b):
+    return a * b   
+>>>>>>> feature/calculator-multiply
