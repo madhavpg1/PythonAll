@@ -14,6 +14,7 @@ def subtract_num(a, b):
 
 def power(a, b):
     #raise a to the power of b and return the result
+    #return a ** b
     return a ** b
 =======
 >>>>>>> feature/calculator-substract
